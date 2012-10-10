@@ -1,6 +1,6 @@
 There are a range of technologies that address different problems with creating, publishing and using open data. The aim of this project is to pull together information about these technologies, their advantages and disadvantages, to enable those who are performing these tasks to choose an appropriate technology.
 
-This Wiki contains pages that form a review of open data technologies. Reviews should all follow the same template (see template.md within each directory). Reviews of tools should follow the [Tool Template](Tool-Template) while those of formats should follow the [Format Template](Format-Template). This page should provide links into the reviews; it's possible for a single tool to fall under more than one heading.
+This Wiki contains pages that form a review of open data technologies. Reviews should all follow the same template (see template.md within each directory). Reviews of tools should follow the [[Tool Template]] while those of formats should follow the [[Format Template]]. This page should provide links into the reviews; it's possible for a single tool to fall under more than one heading.
 
 ## Cleaning / Transformation Tools
 
