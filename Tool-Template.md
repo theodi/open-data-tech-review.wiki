@@ -21,6 +21,10 @@ _Describe what the tool does._
 
 _Describe the terms for using the tool: whether there is a free version, what the restrictions are on its use, what the pricing would be for the paid-for version._
 
+### Support
+
+_Describe the levels of support provided for the tool, including what level of documentation is available and whether it's possible to get a support contract if it is an open source product._
+
 ## Openness
 
 ### Open Data

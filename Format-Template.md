@@ -18,6 +18,10 @@ _Describe what the format encodes._
   * _of_
   * _features_
 
+### Documentation
+
+_Describe the level of documentation that is available for the format._
+
 ## Openness
 
 ### Open Data
