@@ -4,14 +4,22 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 
 ## Cleaning / Transformation Tools
 
-  * Google Refine
+  * Google Refine (note: this will become Open Refine, soon). We may also want to consider [RDF Refine](http://refine.deri.ie/)
   * Tableau
   * ...
+
+### Web Data Extraction Tools
+
+ * [Apache any23](http://any23.org/)
+
+### Enterprise API Data Extraction Tools
+
+ * [Apache ManifoldCF](http://manifoldcf.apache.org/)
 
 ### Excel Data Extraction Tools
 
   * XLWrap
-  * ...
+  * [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation)
 
 ### PDF Data Extraction Tools
 
@@ -21,13 +29,14 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 
 ### Cloud Storage
 
-  * Google Apps
+  * Google Apps (you mean GAS's [ScriptDB](https://developers.google.com/apps-script/scriptdb) or Google Drive or ...?
   * ...
 
 ### JSON Storage
 
   * MongoDB
-  * ...
+  * CouchDB
+  * [Elasticsearch](http://www.elasticsearch.org/) 
 
 ### XML Storage
 
@@ -37,7 +46,7 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 
 ### Triplestores
 
-  * Jena
+  * [Apache Jena](http://jena.apache.org/)
   * OWLIM
   * 4store
   * 5store
@@ -48,9 +57,9 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 ## Publication Tools
 
   * Google Apps
-  * OData
+  * OASIS OData
   * Callimachus
-  * ...
+  * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
 
 ### Linked Data API
 
@@ -71,5 +80,5 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 
   * JSON
   * XML
-  * Turtle
+  * RDF Turtle
   * ...
