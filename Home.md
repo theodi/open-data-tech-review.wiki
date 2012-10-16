@@ -23,7 +23,7 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 
 ### PDF Data Extraction Tools
 
-  * ...
+  * [Scraper Wiki](https://scraperwiki.com/)
 
 ## Storage
 
