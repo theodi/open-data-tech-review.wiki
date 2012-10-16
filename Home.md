@@ -10,7 +10,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Web Data Extraction Tools
 
- * [Apache any23](http://any23.org/)
+ * [Apache Any23](http://any23.apache.org/)
 
 ### Enterprise API Data Extraction Tools
 
@@ -20,6 +20,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
   * XLWrap
   * [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation)
+  * [Apache Any23](http://any23.apache.org/any23-plugins.html)
 
 ### PDF Data Extraction Tools
 
@@ -49,6 +50,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 ### Triplestores
 
   * [Apache Jena](http://jena.apache.org/)
+  * [OpenRDF Sesame](http://www.openrdf.org/)
   * OWLIM
   * 4store
   * 5store
@@ -60,6 +62,23 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
   * [GraphPusher](https://github.com/csarven/graphpusher)
 
+## Semantic analysis
+
+### OWL libraries
+
+  * [OWLAPI](http://owlapi.sourceforge.net/)
+  * [Apache Jena](http://jena.apache.org/)
+  * [Alibaba](http://www.openrdf.org/alibaba.jsp)
+
+### OWL reasoners
+
+  * Pellet
+  * HermiT
+  * RacerPro
+  * Fact++
+  * JFact
+  * [Elk](https://github.com/klinovp/elk)
+
 ## Publication Tools
 
   * Google Apps
@@ -70,7 +89,9 @@ This page is a list of open data tools. Each tool should be linked to its home p
 ### Linked Data API
 
   * Puelia
-  * Elda
+  * [Elda](http://code.google.com/p/elda/)
+  * [QueryAll](https://github.com/queryall/queryall)
+  * [Pubby](https://github.com/cygri/pubby)
   * ...
 
 ## Visualisation Tools
