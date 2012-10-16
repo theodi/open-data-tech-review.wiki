@@ -1,6 +1,6 @@
 There are a range of technologies that address different problems with creating, publishing and using open data. The aim of this project is to pull together information about these technologies, their advantages and disadvantages, to enable those who are performing these tasks to choose an appropriate technology.
 
-This Wiki contains pages that form a review of open data technologies. Reviews should all follow the same template (see template.md within each directory). Reviews of tools should follow the [[Tool Template]] while those of formats should follow the [[Format Template]]. This page should provide links into the reviews; it's possible for a single tool to fall under more than one heading.
+This page is a list of open data tools. Each tool should be linked to its home page, have a short description and a list of tags which could be extracted later.
 
 ## Cleaning / Transformation Tools
 
@@ -41,7 +41,7 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 ### XML Storage
 
   * Exist
-  * MarkLogic
+  * [MarkLogic](http://www.marklogic.com/) - XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers - Tags: xml database, xquery, xslt, closed source
   * ...
 
 ### Triplestores
@@ -74,11 +74,4 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
   * d3js
   * Processing
   * Gephi
-  * ...
-
-## Data Formats
-
-  * JSON
-  * XML
-  * RDF Turtle
   * ...
