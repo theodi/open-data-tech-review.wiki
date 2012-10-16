@@ -29,7 +29,8 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Cloud Storage
 
-  * Google Apps (you mean GAS's [ScriptDB](https://developers.google.com/apps-script/scriptdb) or Google Drive or ...?
+  * [Google Drive](https://drive.google.com) - stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog - Tags: spreadsheet, form, cloud
+  * [ScriptDB](https://developers.google.com/apps-script/scriptdb)
   * ...
 
 ### JSON Storage
