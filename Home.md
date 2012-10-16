@@ -6,7 +6,7 @@ This Wiki contains pages that form a review of open data technologies. Reviews s
 
   * Google Refine (note: this will become Open Refine, soon). We may also want to consider [RDF Refine](http://refine.deri.ie/)
   * Tableau
-  * ...
+  * [Tabels](http://idi.fundacionctic.org/tabels/)
 
 ### Web Data Extraction Tools
 
