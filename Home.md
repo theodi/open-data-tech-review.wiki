@@ -55,6 +55,10 @@ This page is a list of open data tools. Each tool should be linked to its home p
   * Stardog
   * ...
 
+### Retrieval and Loading ###
+
+  * [GraphPusher](https://github.com/csarven/graphpusher)
+
 ## Publication Tools
 
   * Google Apps
