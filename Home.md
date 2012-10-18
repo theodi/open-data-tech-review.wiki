@@ -1,6 +1,6 @@
 There are a range of technologies that address different problems with creating, publishing and using open data. The aim of this project is to pull together information about these technologies, their advantages and disadvantages, to enable those who are performing these tasks to choose an appropriate technology.
 
-This page is a list of open data tools. Each tool should be linked to its home page, have a short description and a list of tags which could be extracted later.
+This page is a list of open data tools. Each tool should be linked to its home page, have a short description, a link to the organisation that has developed it, and a list of tags which could be extracted later.
 
 ## Cleaning / Transformation Tools
 
@@ -30,7 +30,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Cloud Storage
 
-  * [Google Drive](https://drive.google.com) - stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog - Tags: spreadsheet, form, cloud
+  * [Google Drive](https://drive.google.com) - stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog - From: [Google](http://google.com) - Tags: spreadsheet, form, cloud
   * Dropbox
   * [ScriptDB](https://developers.google.com/apps-script/scriptdb)
   * ...
@@ -44,7 +44,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 ### XML Storage
 
   * Exist
-  * [MarkLogic](http://www.marklogic.com/) - XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers - Tags: xml database, xquery, xslt, closed source
+  * [MarkLogic](http://www.marklogic.com/) - XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers - From: [MarkLogic](http://www.marklogic.com/) - Tags: xml database, xquery, xslt, closed source
   * ...
 
 ### Triplestores
