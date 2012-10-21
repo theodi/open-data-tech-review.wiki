@@ -34,9 +34,9 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### JSON Storage
 
-  * [MongoDB](http://www.mongodb.org/)
-  * [Apache CouchDB](http://couchdb.apache.org/)
-  * [Elasticsearch](http://elasticsearch.org/) 
+  * [MongoDB](http://www.mongodb.org/): JSON database with replication, sharding, map/reduce and querying &mdash; _From: [MongoDB](http://www.mongodb.org/) - Tags: json database, map/reduce, open source_
+  * [Apache CouchDB](http://couchdb.apache.org/): JSON database with replication, map/reduce &mdash; _From: [Apache CouchDB](http://couchdb.apache.org/) - Tags: json database, map/reduce, open source_
+  * [Elasticsearch](http://elasticsearch.org/): JSON database with HTTP-based searching &mdash; _From: [Elasticsearch](http://elasticsearch.org/) - Tags: json database, search, open source_
 
 ### XML Storage
 
