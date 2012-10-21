@@ -28,6 +28,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Cloud Storage
 
+  * [Amazon S3](http://aws.amazon.com/s3/): Stores files for publication on the web; pricing based on amount stored and number of requests &mdash; _From: [Amazon](http://www.amazon.com/) - Tags: cloud, storage_
   * [Google Drive](https://drive.google.com): Stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog &mdash; _From: [Google](http://google.com) - Tags: spreadsheet, form, cloud_
   * [ScriptDB](https://developers.google.com/apps-script/scriptdb): Stores JSON data for use with Google Apps Script &mdash; _From: [Google](http://google.com) - Tags: JSON, cloud_
   * [Dropbox](https://www.dropbox.com/): Stores any files, which can then be made public on the web; paid-for option for organisations &mdash; _From: [Dropbox](https://www.dropbox.com/) - Tags: file storage, cloud_
