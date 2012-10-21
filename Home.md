@@ -103,4 +103,4 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
   * d3js
   * Processing
   * Gephi
-  * ...
+  * [LODvis](http://lodvisualization.appspot.com/)
