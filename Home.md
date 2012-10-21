@@ -11,7 +11,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Web Data Extraction Tools
 
- * [Apache Any23](http://any23.apache.org/)
+ * [Apache Any23](http://any23.apache.org/): 'Anything To Triples' (any23) is a library, a web service and a command line tool that extracts structured data from Web documents. &mdash;  _From: [Apache](http://apache.org) - Tags: RDF, RDFa, Microdata, Microformats, CSV_
 
 ### Enterprise API Data Extraction Tools
 
