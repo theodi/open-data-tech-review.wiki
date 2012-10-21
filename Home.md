@@ -49,14 +49,16 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Triplestores
 
+_Note that Lars Marius Garshol has put together a very nice [comparison of RDF stores](http://www.garshol.priv.no/blog/231.html)._
+
+  * [4store](http://4store.org/)
+  * [5store](http://4store.org/trac/wiki/5store)
   * [Apache Jena](http://jena.apache.org/)
+  * [BrightstarDB](http://brightstardb.com/)
   * [OpenRDF Sesame](http://www.openrdf.org/)
-  * OWLIM
-  * 4store
-  * 5store
-  * Virtuoso
-  * Stardog
-  * ...
+  * [OWLIM](http://www.ontotext.com/owlim)
+  * [Stardog](http://stardog.com/)
+  * [Virtuoso](http://virtuoso.openlinksw.com/)
 
 ### Retrieval and Loading ###
 
