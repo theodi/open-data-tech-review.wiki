@@ -95,6 +95,8 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
 ## Visualisation Tools
 
+_See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/latest/reference/visualization.html)_
+
   * Google Visualisation Tools
   * R
   * d3js
