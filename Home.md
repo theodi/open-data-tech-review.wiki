@@ -22,10 +22,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
   * [XLWrap](http://xlwrap.sourceforge.net/):  A spreadsheet-to-RDF wrapper, capable of transforming spreadsheets to arbitrary RDF graphs based on a mapping specification. It supports Microsoft Excel and OpenDocument spreadsheets such CSV/TSV files and it can load local files or download remote files via HTTP. &mdash; _From: [Andreas Langegger](http://www.langegger.at/) - Tags: RDF, Excel, CSV, TSV_
   * [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation): A quick and easy way to produce RDF from CSV &mdash; _From: [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) at RPI - Tags: RDF, CSV, TSV_
   * [Apache Any23](http://any23.apache.org/any23-plugins.html) &mdash; _see above, Web Data Extraction Tools_.
-
-### PDF Data Extraction Tools
-
-  * [Scraper Wiki](https://scraperwiki.com/)
+  * [ScraperWiki](https://scraperwiki.com/): Collaborative routine scraping of websites and Excel files to create an API &mdash; From: [ScraperWiki](https://scraperwiki.com/) - Tags: HTML, CSV, Excel, API, scraping
 
 ## Storage
 
