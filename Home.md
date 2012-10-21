@@ -4,9 +4,10 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ## Cleaning / Transformation Tools
 
-  * Google Refine (note: this will become Open Refine, soon). We may also want to consider [RDF Refine](http://refine.deri.ie/)
+  * [Google Refine](http://code.google.com/p/google-refine/) (note that this will become Open Refine, soon): allows to clean up, transform, and link data &mdash; _From: [Google](http://google.com) - Tags: cleaning, transformation, tabular data, linking, reconciliation, desktop tool_
+  * [RDF Refine](http://refine.deri.ie/): Google Refine extension for exporting RDF &mdash; _From: [DERI](http://deri.ie) - Tags: RDF, linking, reconciliation, plug-in_
+  * [Tabels](http://idi.fundacionctic.org/tabels/): allows to clean up, transform, and link data, not only CSV, etc. but also  PC-Axis, ESRI shapefile, etc. &mdash; _From: [CTIC](http://www.fundacionctic.org/en) - Tags: cleaning, transformation, tabular data, linking, reconciliation, online tool_
   * Tableau
-  * [Tabels](http://idi.fundacionctic.org/tabels/)
 
 ### Web Data Extraction Tools
 
