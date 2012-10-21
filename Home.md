@@ -4,9 +4,9 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ## Cleaning / Transformation Tools
 
-  * [Google Refine](http://code.google.com/p/google-refine/) (note that this will become Open Refine, soon): allows to clean up, transform, and link data &mdash; _From: [Google](http://google.com) - Tags: cleaning, transformation, tabular data, linking, reconciliation, desktop tool_
+  * [Google Refine](http://code.google.com/p/google-refine/) (note that this will become Open Refine, soon): Allows to clean up, transform, and link data in tabular form &mdash; _From: [Google](http://google.com) - Tags: cleaning, transformation, tabular data, linking, reconciliation, desktop tool_
   * [RDF Refine](http://refine.deri.ie/): Google Refine extension for exporting RDF &mdash; _From: [DERI](http://deri.ie) - Tags: RDF, linking, reconciliation, plug-in_
-  * [Tabels](http://idi.fundacionctic.org/tabels/): allows to clean up, transform, and link data, not only CSV, etc. but also  PC-Axis, ESRI shapefile, etc. &mdash; _From: [CTIC](http://www.fundacionctic.org/en) - Tags: cleaning, transformation, tabular data, linking, reconciliation, online tool_
+  * [Tabels](http://idi.fundacionctic.org/tabels/): Allows to clean up, transform, and link data, not only CSV, etc. but also  PC-Axis, ESRI shapefile, etc. &mdash; _From: [CTIC](http://www.fundacionctic.org/en) - Tags: cleaning, transformation, tabular data, linking, reconciliation, online tool_
   * Tableau
 
 ### Web Data Extraction Tools
@@ -31,21 +31,20 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Cloud Storage
 
-  * [Google Drive](https://drive.google.com) - stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog - From: [Google](http://google.com) - Tags: spreadsheet, form, cloud
-  * Dropbox
+  * [Google Drive](https://drive.google.com): Stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog &mdash; _From: [Google](http://google.com) - Tags: spreadsheet, form, cloud_
+  * [Dropbox](https://www.dropbox.com/)
   * [ScriptDB](https://developers.google.com/apps-script/scriptdb)
-  * ...
 
 ### JSON Storage
 
-  * MongoDB
-  * CouchDB
-  * [Elasticsearch](http://www.elasticsearch.org/) 
+  * [MongoDB](http://www.mongodb.org/)
+  * [Apache CouchDB](http://couchdb.apache.org/)
+  * [Elasticsearch](http://elasticsearch.org/) 
 
 ### XML Storage
 
   * Exist
-  * [MarkLogic](http://www.marklogic.com/) - XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers - From: [MarkLogic](http://www.marklogic.com/) - Tags: xml database, xquery, xslt, closed source
+  * [MarkLogic](http://www.marklogic.com/): XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers &mdash; _From: [MarkLogic](http://www.marklogic.com/) - Tags: xml database, xquery, xslt, closed source_
   * ...
 
 ### Triplestores
