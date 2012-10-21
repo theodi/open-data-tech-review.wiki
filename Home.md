@@ -15,7 +15,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Enterprise API Data Extraction Tools
 
- * [Apache ManifoldCF](http://manifoldcf.apache.org/)
+ * [Apache ManifoldCF](http://manifoldcf.apache.org/en_US/index.html): A framework for connecting source content repositories (like Microsoft Sharepoint and EMC Documentum) to target repositories (such as Apache Solr, OpenSearchServer or ElasticSearch). &mdash;  _From: [Apache](http://apache.org) - Tags: RDF, RDFa, Microdata, Microformats, CSV_
 
 ### Excel Data Extraction Tools
 
