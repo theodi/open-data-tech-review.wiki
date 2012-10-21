@@ -41,9 +41,8 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### XML Storage
 
-  * Exist
+  * [Exist](http://exist-db.org/): XML database; supports XQuery, XSLT &mdash; _From: [Exist](http://exist-db.org/) - Tags: xml database, xquery, xslt, open source_
   * [MarkLogic](http://www.marklogic.com/): XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers &mdash; _From: [MarkLogic](http://www.marklogic.com/) - Tags: xml database, xquery, xslt, closed source_
-  * ...
 
 ### Triplestores
 
