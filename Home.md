@@ -84,6 +84,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
   * OASIS OData
   * Callimachus
   * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
+  * [ckan](http://ckan.org/): For publishing, storing, and managing datasets.
 
 ### Linked Data API
 
@@ -103,3 +104,4 @@ _See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/lates
   * Processing
   * Gephi
   * [LODvis](http://lodvisualization.appspot.com/)
+  * [ckan](http://ckan.org/): Has some visualisation, particularly around geolocation data.
