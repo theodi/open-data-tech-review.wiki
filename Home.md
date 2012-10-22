@@ -127,3 +127,7 @@ _See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/lates
  * [Pivot Viewer](http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtTipsAndTricksGuide#Pivot%20Viewer%20and%20CXML)
  * Processing
  * R
+
+## Development Frameworks
+
+ * [CubicWeb](http://www.cubicweb.org) a semantic web framework written in Python to load, store, query, visualise and republish/share (open)data.
