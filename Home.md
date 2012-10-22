@@ -88,6 +88,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
   * Callimachus
   * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
   * [ckan](http://ckan.org/): For publishing, storing, and managing datasets.
+  * [LODSPeaKr](http://alangrafu.github.com/lodspeakr/) LODSPeaKr is a framework for quickly and easily creating Linked Data applications and for publishing RDF data. LODSPeaKr's SPARQL-based modelling approach lets you move quickly from SPARQL queries to published applications. Check out the [gallery of demo applications!](http://alangrafu.github.com/lodspeakr/applications.html) - _From: [Alvaro Graves](http://alangrafu.github.com/lodspeakr/) (TWC RPI) - Tags: SPARQL, linked data, publishing_
 
 ### Linked Data API
 
