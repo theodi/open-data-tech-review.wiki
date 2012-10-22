@@ -21,6 +21,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
   * [XLWrap](http://xlwrap.sourceforge.net/):  A spreadsheet-to-RDF wrapper, capable of transforming spreadsheets to arbitrary RDF graphs based on a mapping specification. It supports Microsoft Excel and OpenDocument spreadsheets such CSV/TSV files and it can load local files or download remote files via HTTP. &mdash; _From: [Andreas Langegger](http://www.langegger.at/) - Tags: RDF, Excel, CSV, TSV_
   * [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation): A quick and easy way to produce RDF from CSV &mdash; _From: [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) at RPI - Tags: RDF, CSV, TSV_
+  * [csv2xml](https://github.com/digital-preservation/csv-tools): An XSLT for converting CSV to XML; _From: [The National Archives](http://www.nationalarchives.gov.uk) - Tags: XML, CSV, TSV
   * [Apache Any23](http://any23.apache.org/any23-plugins.html) &mdash; _see above, Web Data Extraction Tools_.
   * [ScraperWiki](https://scraperwiki.com/): Collaborative routine scraping of websites and Excel files to create an API &mdash; _From: [ScraperWiki](https://scraperwiki.com/) - Tags: HTML, CSV, Excel, API, scraping_
   * [cDatset] (http://ramblings.mcpher.com/Home/excelquirks/json): Anything jSon to Excel related, and library of Rest API/Excel integrations - Tags: jSon, Rest , Excel
@@ -42,7 +43,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### XML Storage
 
-  * [Exist](http://exist-db.org/): XML database; supports XQuery, XSLT &mdash; _From: [Exist](http://exist-db.org/) - Tags: xml database, xquery, xslt, open source_
+  * [eXist](http://exist-db.org/): Native XML database and App platform; supports XQuery, XSLT, JSON, HTML. As well as XML, can also store and index binary documents. Tags: xml database, xquery, xslt, json, open source_
   * [MarkLogic](http://www.marklogic.com/): XML database, can be used for storing binaries as well; supports XQuery, XSLT; can be configured to create web applications; 'Express' license for single developers &mdash; _From: [MarkLogic](http://www.marklogic.com/) - Tags: xml database, xquery, xslt, closed source_
 
 ### Triplestores
