@@ -2,6 +2,8 @@ There are a range of technologies that address different problems with creating,
 
 This page is a list of open data tools. Each tool should be linked to its home page, have a short description, a link to the organisation that has developed it, and a list of tags which could be extracted later.
 
+As with Wikipedia, if something is missing add it so we all can know ;-)
+
 ## Cleaning / Transformation Tools
 
 ### Web Data Extraction Tools
@@ -34,12 +36,14 @@ This page is a list of open data tools. Each tool should be linked to its home p
 
 ### Cloud Storage
 
+ * [OpenStack Swift/S3](http://www.openstack.org/software/openstack-storage/): Open Source Cloud (IaaS) software using similar (interoperable) APIs as Amazon.  Multiple country based providers/companies that can assure provenance of data in the originating country (e.g. not subject to Patriot Act).
  * [Amazon S3](http://aws.amazon.com/s3/): Stores files for publication on the web; pricing based on amount stored and number of requests &mdash; _From: [Amazon](http://www.amazon.com/) - Tags: cloud, storage_
  * [Dropbox](https://www.dropbox.com/): Stores any files, which can then be made public on the web; paid-for option for organisations &mdash; _From: [Dropbox](https://www.dropbox.com/) - Tags: file storage, cloud_
  * [Google Drive](https://drive.google.com): Stores spreadsheets, which can be populated through forms you create, and can make them available on the web; used by Guardian Data Blog &mdash; _From: [Google](http://google.com) - Tags: spreadsheet, form, cloud_
  * [ScriptDB](https://developers.google.com/apps-script/scriptdb): Stores JSON data for use with Google Apps Script &mdash; _From: [Google](http://google.com) - Tags: JSON, cloud_
 
 ### JSON Storage
+_Note what about key:value stores or rather see NoSQL wikipedia article?
 
  * [Apache CouchDB](http://couchdb.apache.org/): JSON database with replication, map/reduce &mdash; _From: [Apache CouchDB](http://couchdb.apache.org/) - Tags: json database, map/reduce, open source_
  * [Elasticsearch](http://elasticsearch.org/): JSON database with HTTP-based searching &mdash; _From: [Elasticsearch](http://elasticsearch.org/) - Tags: json database, search, open source_
@@ -53,6 +57,7 @@ This page is a list of open data tools. Each tool should be linked to its home p
  * [OpenLink Virtuoso](http://virtuoso.openlinksw.com/): [XML feature tutorials](http://demo.openlinksw.com/tutorial/xml/)
 
 ### Triplestores
+_Note what about Graph stores like neo4j ?
 
 _Note that Lars Marius Garshol has put together a very nice [comparison of RDF stores](http://www.garshol.priv.no/blog/231.html)._
 
@@ -89,15 +94,17 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
 ## Publication Tools
 
- * Callimachus
  * [ckan](http://ckan.org/): For publishing, storing, and managing datasets.
- * Google Apps
  * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
  * [LODSPeaKr](http://alangrafu.github.com/lodspeakr/) LODSPeaKr is a framework for quickly and easily creating Linked Data applications and for publishing RDF data. LODSPeaKr's SPARQL-based modelling approach lets you move quickly from SPARQL queries to published applications. Check out the [gallery of demo applications!](http://alangrafu.github.com/lodspeakr/applications.html) - _From: [Alvaro Graves](https://github.com/alangrafu) @ @ [TWC RPI](http://tw.rpi.edu/) - Tags: SPARQL, linked data, publishing_
- * OASIS OData
  * [OpenLink Data Spaces (ODS)](http://ods.openlinksw.com/)
  * [OpenLink Virtuoso and its Sponger](http://virtuoso.openlinksw.com/)
  * [URIBurner](http://uriburner.com/): service deliveriing RDF-based structured descriptions of Web-addressable resources (documents or real-world objects) in a variety of formats through Generic HTTP URIs. The underlying technology is Virtuoso's Sponger, which takes an existing Web-accessible resource (webpage, media) and generates an RDF graph of its metadata using existing well-known ontologies as well as site-specific knowledge. URIBurner then re-presents this data either as a new HTML webpage, or directly as RDF in a variety of serializations (RDF/XML, text/n3, turtle, JSON). 
+ * [MyTardis](https://github.com/mytardis/mytardis): primarily used in the Academic sector for connecting to scientific instruments to store their data output, e.g. The Australia Syncrotron stores the data produced from its nine beam lines via MyTardis which then provides a GUI for scientists to share, license and publish their data for reference as part of their research.  Can be used with almost any scientific instrument that produces digital data, including microscopy, electron microscope, magnetic resonance imaging (fMRI, MRI), environmental sensors, marine sensors, etc.
+ * [DataFlow](http://www.dataflow.ox.ac.uk/)
+ * Callimachus
+ * OASIS OData
+ * Google Apps
 
 ### Linked Data API
 
