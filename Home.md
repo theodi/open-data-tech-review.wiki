@@ -96,6 +96,8 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
  * [LODSPeaKr](http://alangrafu.github.com/lodspeakr/) LODSPeaKr is a framework for quickly and easily creating Linked Data applications and for publishing RDF data. LODSPeaKr's SPARQL-based modelling approach lets you move quickly from SPARQL queries to published applications. Check out the [gallery of demo applications!](http://alangrafu.github.com/lodspeakr/applications.html) - _From: [Alvaro Graves](https://github.com/alangrafu) @ @ [TWC RPI](http://tw.rpi.edu/) - Tags: SPARQL, linked data, publishing_
  * OASIS OData
  * [OpenLink Data Spaces (ODS)](http://ods.openlinksw.com/)
+ * [OpenLink Virtuoso and its Sponger](http://virtuoso.openlinksw.com/)
+ * [URIBurner](http://uriburner.com/): service deliveriing RDF-based structured descriptions of Web-addressable resources (documents or real-world objects) in a variety of formats through Generic HTTP URIs. The underlying technology is Virtuoso's Sponger, which takes an existing Web-accessible resource (webpage, media) and generates an RDF graph of its metadata using existing well-known ontologies as well as site-specific knowledge. URIBurner then re-presents this data either as a new HTML webpage, or directly as RDF in a variety of serializations (RDF/XML, text/n3, turtle, JSON). 
 
 ### Linked Data API
 
@@ -115,5 +117,6 @@ _See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/lates
  * Google Visualisation Tools
  * [LODvis](http://lodvisualization.appspot.com/)
  * [OpenLink Data Explorer (ODE)](http://ode.openlinksw.com/)
+ * [Pivot Viewer](http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtTipsAndTricksGuide#Pivot%20Viewer%20and%20CXML)
  * Processing
  * R
