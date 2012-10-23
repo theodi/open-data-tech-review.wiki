@@ -29,6 +29,8 @@ As with Wikipedia, if something is missing add it so we all can know ;-)
  * [ScraperWiki](https://scraperwiki.com/): Collaborative routine scraping of websites and Excel files to create an API &mdash; _From: [ScraperWiki](https://scraperwiki.com/) - Tags: HTML, CSV, Excel, API, scraping_
  * [Tabels](http://idi.fundacionctic.org/tabels/): Allows to clean up, transform, and link data, not only CSV, etc. but also  PC-Axis, ESRI shapefile, etc. &mdash; _From: [CTIC](http://www.fundacionctic.org/en) - Tags: cleaning, transformation, tabular data, linking, reconciliation, online tool_
  * [XLWrap](http://xlwrap.sourceforge.net/):  A spreadsheet-to-RDF wrapper, capable of transforming spreadsheets to arbitrary RDF graphs based on a mapping specification. It supports Microsoft Excel and OpenDocument spreadsheets such CSV/TSV files and it can load local files or download remote files via HTTP. &mdash; _From: [Andreas Langegger](http://www.langegger.at/) - Tags: RDF, Excel, CSV, TSV_
+* [Mr. Data Convertor](http://shancarter.com/data_converter/): Will convert your Excel data into one of several web-friendly formats, including HTML, JSON and XML. Tags: HTML, JSON, XML, Excel, MySQL, Ruby
+
 
 ## Storage
 
