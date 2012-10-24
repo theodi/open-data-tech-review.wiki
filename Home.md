@@ -86,6 +86,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
  * [Elk](https://github.com/klinovp/elk)
  * Fact++
+ * [FuXi](http://code.google.com/p/fuxi/)
  * HermiT
  * JFact
  * [OpenLink Virtuoso](http://virtuoso.openlinksw.com/): [Guide to reasoning features](http://docs.openlinksw.com/virtuoso/rdfsparqlrule.html).
