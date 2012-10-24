@@ -114,6 +114,11 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
  * [QueryAll](https://github.com/queryall/queryall)
  * ...
 
+## Analysis / Data Mining Tools 
+
+[R] (http://www.r-project.org/): focused on statistical analysis, but many packages available.
+[Weka] (http://www.cs.waikato.ac.nz/ml/weka/)
+
 ## Visualisation Tools
 
 _See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/latest/reference/visualization.html)_
@@ -126,7 +131,7 @@ _See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/lates
  * [OpenLink Data Explorer (ODE)](http://ode.openlinksw.com/)
  * [Pivot Viewer](http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtTipsAndTricksGuide#Pivot%20Viewer%20and%20CXML)
  * Processing
- * R
+ * [R] (http://www.r-project.org/)
 
 ## Development Frameworks
 
