@@ -116,8 +116,8 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
 ## Analysis / Data Mining Tools 
 
-[R] (http://www.r-project.org/): focused on statistical analysis, but many packages available.
-[Weka] (http://www.cs.waikato.ac.nz/ml/weka/)
+* [R] (http://www.r-project.org/): focused on statistical analysis, but many packages available.
+* [Weka] (http://www.cs.waikato.ac.nz/ml/weka/)
 
 ## Visualisation Tools
 
