@@ -109,7 +109,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
  * [Elda](http://code.google.com/p/elda/)
  * [Pubby](https://github.com/cygri/pubby)
- * Puelia
+ * [Puelia](http://code.google.com/p/puelia-php/)
  * [QueryAll](https://github.com/queryall/queryall)
  * ...
 
