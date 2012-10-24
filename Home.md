@@ -24,6 +24,7 @@ As with Wikipedia, if something is missing add it so we all can know ;-)
  * [csv2rdf4lod automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki): (aka "csv2rdf4lod") csv2rdf4lod provides a quick and easy way to produce an RDF encoding of data available in CSV format. csv2rdf4lod also functions as a custom reasoner tailored for heavy-duty data integration. Although csv2rdf4lod can handle tabular data from well-structured RDBMS dumps, its forte is in handling "messier" tabular data created manually or using less rigorous information modeling strategies -- perfect for handling real data that evolved ''in the wild''. In either case, csv2rdf4lod is designed to aggregate and integrate multiple versions of multiple datasets of multiple source organizations in an incremental and backward-compatible way. Strong emphasis on provenance. - _From: [Tim Lebo](https://github.com/timrdf) @ [TWC RPI](http://tw.rpi.edu/) - Tags: csv, RDF, linked data, data quality, reconciliation, transformation, enhancement, provenance, linking, workflow_ 
  * [csv2xml](https://github.com/digital-preservation/csv-tools): An XSLT for converting CSV to XML; _From: [The National Archives](http://www.nationalarchives.gov.uk) - Tags: XML, CSV, TSV
  * [Google Refine](http://code.google.com/p/google-refine/) (note that this will become Open Refine, soon): Allows to clean up, transform, and link data in tabular form &mdash; _From: [Google](http://google.com) - Tags: cleaning, transformation, tabular data, linking, reconciliation, desktop tool_
+ * [MessyTables](https://github.com/okfn/messytables): Python library to cope well opening the various variants of CSV and Excel files. It is used by OpenSpending amongst other OKF projects.
  * [OpenLink Virtuoso Sponger](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/VirtSponger): Existing Cartridges support transformation from CSV and other tabular formats, among many other targets, to RDF. More cartridges are always under development.
  * [RDF Refine](http://refine.deri.ie/): Google Refine extension for exporting RDF &mdash; _From: [DERI](http://deri.ie) - Tags: RDF, linking, reconciliation, plug-in_
  * [ScraperWiki](https://scraperwiki.com/): Collaborative routine scraping of websites and Excel files to create an API &mdash; _From: [ScraperWiki](https://scraperwiki.com/) - Tags: HTML, CSV, Excel, API, scraping_
@@ -124,6 +125,8 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 _See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/latest/reference/visualization.html)_
 
  * [ckan](http://ckan.org/): Has some visualisation, particularly around geolocation data.
+     * Spreadsheet previewer and grapher - (http://okfnlabs.org/recline/)
+     * WMS viewer using OpenLayers - (https://bitbucket.org/dread/ckanext-os)
  * d3js
  * Gephi
  * Google Visualisation Tools
