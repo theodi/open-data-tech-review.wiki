@@ -97,6 +97,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 ## Publication Tools
 
  * [ckan](http://ckan.org/): For publishing, storing, and managing datasets.
+ * [iQvoc](http://iqvoc.net): For creating SKOS(-XL) vocabularies (thesauri, taxonomies, classification schemes etc.)
  * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
  * [LODSPeaKr](http://alangrafu.github.com/lodspeakr/) LODSPeaKr is a framework for quickly and easily creating Linked Data applications and for publishing RDF data. LODSPeaKr's SPARQL-based modelling approach lets you move quickly from SPARQL queries to published applications. Check out the [gallery of demo applications!](http://alangrafu.github.com/lodspeakr/applications.html) - _From: [Alvaro Graves](https://github.com/alangrafu) @ @ [TWC RPI](http://tw.rpi.edu/) - Tags: SPARQL, linked data, publishing_
  * [OpenLink Data Spaces (ODS)](http://ods.openlinksw.com/)
