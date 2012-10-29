@@ -1,6 +1,6 @@
-There are a range of technologies that address different problems with creating, publishing and using open data. The aim of this project is to pull together information about these technologies, their advantages and disadvantages, to enable those who are performing these tasks to choose an appropriate technology.
+There are a range of technologies that address different problems with creating, publishing and using open data. The aim of this project is to pull together information about these technologies, their advantages and disadvantages, to enable those who are performing these tasks to choose an appropriate technology, to avoid reinventing tools that already exist, and to identify tools to collaborate on.
 
-This page is a list of open data tools. Each tool should be linked to its home page, have a short description, a link to the organisation that has developed it, and a list of tags which could be extracted later.
+This page is a list of open data tools. The current goal is for breadth rather than depth. Each tool should be linked to its home page, have a short description, a link to the organisation that has developed it, and a list of tags which could be extracted later.
 
 As with Wikipedia, if something is missing add it so we all can know ;-)
 

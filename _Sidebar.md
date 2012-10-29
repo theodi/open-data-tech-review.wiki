@@ -1,1 +1,0 @@
-This page needs a git of scope declared at the top of the page with regards to what the ODI tech review is looking to achieve.
