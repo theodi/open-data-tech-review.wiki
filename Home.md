@@ -123,7 +123,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
 ## Visualisation Tools
 
-_See list in [Data Wrangling Handbook](http://handbook.schoolofdata.org/en/latest/reference/visualization.html)_
+_See list in [Data Wrangling Handbook](http://schoolofdata.org/handbook/reference/visualization/)_
 
  * [ckan](http://ckan.org/): Has some visualisation, particularly around geolocation data.
      * Spreadsheet previewer and grapher - (http://okfnlabs.org/recline/)
