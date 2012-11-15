@@ -136,7 +136,7 @@ _See list in [Data Wrangling Handbook](http://schoolofdata.org/handbook/referenc
  * [Pivot Viewer](http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtTipsAndTricksGuide#Pivot%20Viewer%20and%20CXML)
  * Processing
  * [R] (http://www.r-project.org/)
-
+      * [SPARQL for R](http://cran.r-project.org/web/packages/SPARQL/)
 ## Development Frameworks
 
  * [CubicWeb](http://www.cubicweb.org) a semantic web framework written in Python to load, store, query, visualise and republish/share (open)data.
