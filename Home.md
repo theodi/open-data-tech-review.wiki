@@ -128,6 +128,7 @@ _See list in [Data Wrangling Handbook](http://schoolofdata.org/handbook/referenc
  * [ckan](http://ckan.org/): Has some visualisation, particularly around geolocation data.
      * Spreadsheet previewer and grapher - (http://okfnlabs.org/recline/)
      * WMS viewer using OpenLayers - (https://bitbucket.org/dread/ckanext-os)
+ * [TileMill/Mapbox](http://mapbox.com/tilemill/): Interactive map builder.
  * d3js
  * Gephi
  * Google Visualisation Tools
