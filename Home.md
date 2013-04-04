@@ -12,7 +12,7 @@ As with Wikipedia, if something is missing add it so we all can know ;-)
  * [Tableau Public](http://www.tableausoftware.com/public/): Imports from spreadsheets, databases etc; stores data in the cloud &mdash; _From: [Tableau Software](http://www.tableausoftware.com/) - Tags: spreadsheets, visualisation, Windows, cloud storage_
  * [URIBurner](http://uriburner.com/): service deliveriing RDF-based structured descriptions of Web-addressable resources (documents or real-world objects) in a variety of formats through Generic HTTP URIs. The underlying technology is [OpenLink Virtuoso Sponger](http://virtuoso.openlinksw.com/dataspace/dav/wiki/Main/VirtSponger), which takes an existing Web-accessible resource (webpage, media) and generates an RDF graph of its metadata using existing well-known ontologies as well as site-specific knowledge. URIBurner then re-presents this data either as a new HTML webpage, or directly as RDF in a variety of serializations (RDF/XML, text/n3, turtle, JSON). 
  * [Linked SDMX](https://github.com/csarven/linked-sdmx): SDMX-ML to RDF transformation. See also documentation: [Linked SDMX Data](http://csarven.ca/linked-sdmx-data)
-
+ * [The DataTank](http://thedatatank.com/): see under Publication Tools below.
 
 ### Enterprise API Data Extraction Tools
 
@@ -99,6 +99,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 ## Publication Tools
 
  * [ckan](http://ckan.org/): For publishing, storing, and managing datasets.
+ * [The DataTank](http://thedatatank.com/): Convert & publish data with APIs in CSV, XML, JSON, RDF.
  * [iQvoc](http://iqvoc.net): For creating SKOS(-XL) vocabularies (thesauri, taxonomies, classification schemes etc.)
  * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
  * [LODSPeaKr](http://alangrafu.github.com/lodspeakr/) LODSPeaKr is a framework for quickly and easily creating Linked Data applications and for publishing RDF data. LODSPeaKr's SPARQL-based modelling approach lets you move quickly from SPARQL queries to published applications. Check out the [gallery of demo applications!](http://alangrafu.github.com/lodspeakr/applications.html) - _From: [Alvaro Graves](https://github.com/alangrafu) @ @ [TWC RPI](http://tw.rpi.edu/) - Tags: SPARQL, linked data, publishing_
