@@ -100,6 +100,7 @@ _Note that Lars Marius Garshol has put together a very nice [comparison of RDF s
 
  * [ckan](http://ckan.org/): For publishing, storing, and managing datasets.
  * [The DataTank](http://thedatatank.com/): Convert & publish data with APIs in CSV, XML, JSON, RDF.
+ * [EVE](http://python-eve.org/) ([Github](https://github.com/nicolaiarocci/eve)): RESTful web API framework written in Python. Auto-generates API documentation. As of July 2013, supports XML and JSON data representations. Uses Flask and MongoDB. See also this [presentation](https://speakerdeck.com/nicola/developing-restful-web-apis-with-python-flask-and-mongodb).
  * [iQvoc](http://iqvoc.net): For creating SKOS(-XL) vocabularies (thesauri, taxonomies, classification schemes etc.)
  * [Linked Data Pages](https://github.com/csarven/linked-data-pages)
  * [LODSPeaKr](http://alangrafu.github.com/lodspeakr/) LODSPeaKr is a framework for quickly and easily creating Linked Data applications and for publishing RDF data. LODSPeaKr's SPARQL-based modelling approach lets you move quickly from SPARQL queries to published applications. Check out the [gallery of demo applications!](http://alangrafu.github.com/lodspeakr/applications.html) - _From: [Alvaro Graves](https://github.com/alangrafu) @ @ [TWC RPI](http://tw.rpi.edu/) - Tags: SPARQL, linked data, publishing_
