@@ -143,6 +143,8 @@ _See list in [Data Wrangling Handbook](http://schoolofdata.org/handbook/referenc
  * Processing
  * [R] (http://www.r-project.org/)
       * [SPARQL for R](http://cran.r-project.org/web/packages/SPARQL/)
+ * [Odyssey](https://cartodb.github.io/odyssey.js/): combining maps and storytelling
+ * [CartoDB](https://cartodb.com/): maps from data
 
 ## Development Frameworks
 
