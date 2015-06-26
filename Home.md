@@ -145,6 +145,7 @@ _See list in [Data Wrangling Handbook](http://schoolofdata.org/handbook/referenc
       * [SPARQL for R](http://cran.r-project.org/web/packages/SPARQL/)
  * [Odyssey](https://cartodb.github.io/odyssey.js/): combining maps and storytelling
  * [CartoDB](https://cartodb.com/): maps from data
+ * [Datawrapper](https://datawrapper.de/): outstanding open source tool for simple charts on the web.
 
 ## Development Frameworks
 
