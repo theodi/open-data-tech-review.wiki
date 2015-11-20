@@ -14,6 +14,7 @@ As with Wikipedia, if something is missing add it so we all can know ;-)
  * [Linked SDMX](https://github.com/csarven/linked-sdmx): SDMX-ML to RDF transformation. See also documentation: [Linked SDMX Data](http://csarven.ca/linked-sdmx-data)
  * [The DataTank](http://thedatatank.com/): see under Publication Tools below.
  * [Import.io](http://import.io): freemium app that proposes a user-friendly UI to extract tabular data from Web pages.
+ * [Silk](http://silk-framework.com/):an open source framework for integrating heterogeneous data sources. 
 
 ### Enterprise API Data Extraction Tools
 
