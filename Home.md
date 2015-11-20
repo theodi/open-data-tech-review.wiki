@@ -149,7 +149,8 @@ _See list in [Data Wrangling Handbook](http://schoolofdata.org/handbook/referenc
  * [Odyssey](https://cartodb.github.io/odyssey.js/): combining maps and storytelling
  * [CartoDB](https://cartodb.com/): maps from data
  * [Datawrapper](https://datawrapper.de/): outstanding open source tool for simple charts on the web.
-
+ * [Sextant](http://sextant.di.uoa.gr/): a web-based and mobile ready platform
+for visualizing, exploring and interacting with time-evolving linked geospatial data
 
 ## Development Frameworks
 
